@@ -16,6 +16,6 @@ I'm a computational linguist and a data science enthusiast!
 
 
 # Repo Insights
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kit57)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=kit57&langs_count=6&theme=shadow_blue)](https://github-stats-extended.vercel.app/api/top-langs?username=kit57&langs_count=6&theme=shadow_blue)
 
-<!--- [![Harlok's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=kit57)](https://github.com/anuraghazra/github-readme-stats) --->
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/wakatime?username=kit57&langs_count=4&theme=shadow_blue)](https://wakatime.com/@kit57)
