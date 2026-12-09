@@ -81,6 +81,11 @@ I'm a computational linguist turned AI engineer based in Madrid. I've spent 10+ 
   <br>
 
 <!--START_SECTION:activity-->
+1. ℹ️ Labeled issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
+2. ℹ️ Labeled issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
+3. ❗ Opened issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
+4. 🔒 Closed issue [#26](https://github.com/kit57/repo-admin/issues/26) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
+5. 🔒 Closed issue [#33](https://github.com/kit57/repo-admin/issues/33) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
 <!--END_SECTION:activity-->
 
 </details>
