@@ -1,0 +1,21 @@
+name: "🕹️ Sign the guestbook"
+description: Say hi and leave your mark. High scores welcome.
+title: "Guestbook: "
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for stopping by! Leave a message and I'll reply. 👾
+  - type: input
+    id: from
+    attributes:
+      label: Where are you visiting from?
+      placeholder: "Madrid, a DEV post, LinkedIn…"
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+      placeholder: "Hi Laura! …"
+    validations:
+      required: true

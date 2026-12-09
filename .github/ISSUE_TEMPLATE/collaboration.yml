@@ -1,0 +1,16 @@
+name: "🤝 Let's collaborate"
+description: Pitch a project, talk, or open-source idea.
+title: "Collab: "
+labels: ["collaboration"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you have in mind?
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: How can I reach you? (optional)
+      description: This issue is public, so only share what you're happy to make public.

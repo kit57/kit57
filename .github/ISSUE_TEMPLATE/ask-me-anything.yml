@@ -1,0 +1,23 @@
+name: "💬 Ask me anything"
+description: Questions about AI agents, voice AI, NLP, my projects, or anything else.
+title: "AMA: "
+labels: ["ama"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      placeholder: "How would you design a multi-agent system for…"
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - AI agents / multi-agent systems
+        - Voice AI
+        - NLP / computational linguistics
+        - One of your projects
+        - Career / learning
+        - Something else

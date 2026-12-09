@@ -95,4 +95,14 @@ I'm a computational linguist turned AI engineer based in Madrid. I've spent 10+ 
   <img alt="A pixel snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/kit57/kit57/output/github-snake.svg">
 </picture>
 
+### 👾 Player 2, press start
+
+<p align="center">
+  <a href="https://github.com/kit57/kit57/issues/new?template=guestbook.yml"><img src="https://img.shields.io/badge/%F0%9F%95%B9%EF%B8%8F%20Sign%20the-guestbook-FFD166?style=for-the-badge&labelColor=0d0d1a" alt="Sign the guestbook"></a>
+  <a href="https://github.com/kit57/kit57/issues/new?template=ask-me-anything.yml"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Ask%20me-anything-00E5FF?style=for-the-badge&labelColor=0d0d1a" alt="Ask me anything"></a>
+  <a href="https://github.com/kit57/kit57/issues/new?template=collaboration.yml"><img src="https://img.shields.io/badge/%F0%9F%A4%9D%20Let's-collaborate-7C5CFF?style=for-the-badge&labelColor=0d0d1a" alt="Let's collaborate"></a>
+</p>
+
+<p align="center"><sub>Every click opens a GitHub issue · <a href="https://github.com/kit57/kit57/issues?q=label%3Aguestbook">read the guestbook</a></sub></p>
+
 <p align="center"><sub>Insert coin to continue · <a href="https://kit57.github.io/">kit57.github.io</a></sub></p>
