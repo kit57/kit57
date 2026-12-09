@@ -20,17 +20,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Runs before snk: snk writes dist/ from a root-owned Docker container,
+      # after which this step could no longer write into it.
+      - name: Draw activity graph
+        run: python scripts/activity_graph.py "${{ github.repository_owner }}" dist/github-activity.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?color_snake=#7c5cff&color_dots=#ebedf0,#d9d2ff,#b9a8ff,#8f74ff,#5a3fd6
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#00e5ff&color_dots=#161b22,#2e2660,#4b3aa8,#7c5cff,#b9a8ff
-
-      - name: Draw activity graph
-        run: python scripts/activity_graph.py "${{ github.repository_owner }}" dist/github-activity.svg
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
