@@ -81,11 +81,11 @@ I'm a computational linguist turned AI engineer based in Madrid. I've spent 10+ 
   <br>
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#25](https://github.com/kit57/repo-admin/issues/25) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
-2. 🔒 Closed issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
-3. ℹ️ Labeled issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
+1. 🔒 Closed issue [#32](https://github.com/kit57/repo-admin/issues/32) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
+2. 🔒 Closed issue [#25](https://github.com/kit57/repo-admin/issues/25) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
+3. 🔒 Closed issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
 4. ℹ️ Labeled issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
-5. ❗ Opened issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
+5. ℹ️ Labeled issue [#43](https://github.com/kit57/repo-admin/issues/43) in [kit57/repo-admin](https://github.com/kit57/repo-admin)
 <!--END_SECTION:activity-->
 
 </details>
